@@ -9,7 +9,7 @@ https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/JetBrainsMono.z
 
 2. Extract.
 
-3. put the extracted folder into '/usr/.local/share/fonts' if you want them to be installed only to your user, or '/usr/share/fonts' if you want them installed globally.
+3. put the extracted folder into `/usr/.local/share/fonts` if you want them to be installed only to your user, or '/usr/share/fonts' if you want them installed globally.
 
 4. Rebuild font cache by running 'fc-cache -f -v'
 
