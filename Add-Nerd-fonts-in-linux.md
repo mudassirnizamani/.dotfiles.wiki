@@ -1,8 +1,8 @@
 In Linux, you do:
 
 1. Download (any) Nerdfont.
-You can download from here:
-https://www.nerdfonts.com/font-downloads
+   You can download from here: \\
+   https://www.nerdfonts.com/font-downloads
 
 I like to use JetBrainsMono
 https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/JetBrainsMono.zip
